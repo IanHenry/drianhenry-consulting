@@ -1,16 +1,44 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact Consulting",
-    "section": "",
-    "text": "Contact Me\nFor consulting inquiries:\n\n Book a Free Introductory Conversation \n\nEmail: consulting@drianhenry.co.uk\nLinkedIn: Dr Ian Henry"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Data Strategy & Consulting – Dr Ian Henry",
+    "title": "Data & AI Advice for Research Organisations – Dr Ian Henry",
     "section": "",
-    "text": "Dr Ian Henry\n\n\n\n\n\n\n\n\nConsulting in Science, Data & Strategy\n\n\nTransforming data into insight — and insight into action\n\n\n\n\n1. Overview\n\nI provide strategic consulting and advisory services for organisations in life sciences, healthcare, and data-driven industries — helping them design, implement, and scale effective data and digital strategies.\nWith experience spanning academia, biotech, and corporate R&D — including leadership of data science strategy at AstraZeneca and advisory roles across European research institutes — I bridge the gap between technical innovation and organisational impact.\nConsulting services help organisations: - Define and deliver clear data strategies aligned with business goals\n- Implement FAIR and reproducible data governance frameworks\n- Build capacity in AI, data science, and digital transformation\n- Translate complex data into actionable insight for science and strategy\n- Develop teams and culture for sustainable, data-driven decision-making\n\n\n\n2. Consulting Services\n\n\nData Strategy & Governance  \n\nDesign data strategies tailored to scientific and organisational goals\n\nImplement FAIR, compliant, and scalable data governance frameworks\n\nImprove discoverability, interoperability, and reuse of research data\n\nCreate measurable policies that reduce data access time and increase efficiency\n\n\n\nDigital & AI Transformation  \n\nDevelop actionable roadmaps for digital transformation\n\nIntegrate AI and machine learning for research and operational insight\n\nSupport adoption of cloud, automation, and advanced analytics platforms\n\nAlign technology decisions with organisational capability and culture\n\n\n\nScientific & Clinical Data Consulting  \n\nDesign and interpret multi-modal clinical and omics data projects\n\nBuild reproducible analysis pipelines (Python, R, bioinformatics)\n\nApply data science for translational research and precision medicine\n\nSupport publication-quality results and cross-disciplinary collaboration\n\n\n\n\n\n3. Achievements & Experience\n\n\nStrategic Leadership  \n\nLed AstraZeneca CVRM data science strategy, enhancing R&D decision-making\n\nDirected cross-functional teams in computational biology and data analytics\n\nDelivered end-to-end initiatives from strategy to implementation\n\n\n\nAdvisory Impact  \n\nProvided strategic data science guidance to major European research institutions\n\nConsulted on digital transformation and FAIR data frameworks\n\nHelped organisations unlock actionable insights from complex, distributed data\n\n\n\nProven Results  \n\nReduced data access times from months to hours through data governance reform\n\nDesigned reproducible research workflows across multi-site collaborations\n\nIntegrated academic, clinical, and corporate data for strategic decision-making\n\n\n\n\n\n4. Consulting Philosophy\n\n\nEvidence-Driven Strategy  \n\nGrounded in data-driven decision-making and scientific methodology\n\nBalances innovation with practicality and operational realities\n\nEnsures recommendations are measurable, reproducible, and sustainable\n\n\n\nCollaborative & Adaptive Approach  \n\nWorks closely with stakeholders to co-design solutions\n\nTailors engagement to organisational maturity and capability\n\nBuilds internal ownership for long-term success\n\n\n\nCapacity & Culture Development  \n\nFocuses on team empowerment, mentoring, and knowledge transfer\n\nIntegrates technical delivery with leadership and culture change\n\nHelps organisations grow capability — not dependency\n\n\n\n\n\n5. How I Work\n\n\nCollaborative Workshops  \n\nDiscovery sessions with leadership and technical teams\n\nAlignment of data strategy with business and research objectives\n\nRapid identification of opportunities and blockers\n\n\n\nStrategic Roadmapping  \n\nTailored strategy documents with clear milestones and KPIs\n\nIntegration of technical, organisational, and cultural dimensions\n\nActionable recommendations for sustainable transformation\n\n\n\nMentoring & Team Development  \n\nHands-on mentoring for data and digital teams\n\nCoaching leaders on managing change and technical delivery\n\nBuilding self-sufficient, high-performing analytical teams\n\n\n\n\n\n6. Get in Touch\n\n\nContact Me \nReady to explore how consulting can accelerate your organisation’s goals?\nContact me to discuss your needs or arrange an initial consultation.\n📧 Email: consulting@drianhenry.co.uk\n🌐 Book online: Contact Form →\n\n\nEngagement Options \n\nShort-term strategy sprints or project-specific consulting\n\nLong-term advisory partnerships for ongoing transformation\n\nFlexible engagement formats — remote, hybrid, or on-site\n\n\n\nNext Steps \n\nInitial consultation to define objectives and scope\n\nCustom proposal with clear deliverables and timeline\n\nContinuous collaboration and measurable outcomes\n\n\n\n\n\n\nBridging Coaching & Consulting \n\n\nConsulting turns data and strategy into impact — while coaching develops the people who deliver it.\nTogether, they build the technical and leadership foundations for lasting organisational success.\n\n\nExplore Coaching →"
+    "text": "Dr Ian Henry"
+  },
+  {
+    "objectID": "index.html#where-i-can-help",
+    "href": "index.html#where-i-can-help",
+    "title": "Data & AI Advice for Research Organisations – Dr Ian Henry",
+    "section": "Where I can help",
+    "text": "Where I can help\n\n\nStrategy\n\nData & AI strategy review\nA focused look at your data, people, tools and workflows. You’ll get a short, prioritised plan: what to do first, what to stop, and where AI genuinely helps versus where it’s hype.\n\n\n\nIdeas\n\nTalks & workshops\nTalks and workshops on AI and data in research: what foundation models and predictive biology can realistically do, and how to get value from them. For leadership teams, departments and conferences.\n\n\n\nFoundations\n\nFAIR data & research computing\nMaking data findable and reusable, setting up governance that enables work rather than blocking it, and getting research computing (HPC and cloud) to serve scientists. I’ve used governance reform to cut data access times from months to hours.\n\n\n\nPeople\n\nBuilding data science teams\nHiring plans, team structure, ways of working and mentoring for new data leaders. It’s drawn from building two teams from scratch."
+  },
+  {
+    "objectID": "index.html#why-work-with-me",
+    "href": "index.html#why-work-with-me",
+    "title": "Data & AI Advice for Research Organisations – Dr Ian Henry",
+    "section": "Why work with me",
+    "text": "Why work with me\n\n\nI’ve seen data science deliver in industry\nAs Senior Director, Data Science & AI at a global pharmaceutical company, I have led teams taking data science from discovery into clinical study design.\n\n\nI’ve built research infrastructure\nI founded the Scientific Computing Facility at the Max Planck Institute in Dresden and grew it to a team of 12 serving 400+ scientists.\n\n\nI’m a scientist first\nPhD in computational biology, 26 peer-reviewed papers (Nature, Cell), cited 4,600+ times, and co-inventor on licensed patents.\n\n\nI’ve studied what makes R&D efficient\nMy MBA (Distinction) focused on improving pharma R&D efficiency with data and digital technology. I’m also a Chartered Manager and CMI Fellow."
+  },
+  {
+    "objectID": "index.html#how-i-work",
+    "href": "index.html#how-i-work",
+    "title": "Data & AI Advice for Research Organisations – Dr Ian Henry",
+    "section": "How I work",
+    "text": "How I work\n\n\nIntro call\nA free 30-minute conversation about what you’re trying to achieve and whether I’m the right fit.\n\n\nShort proposal\nA clear scope, deliverables, timeline and cost, so you know exactly what you’re getting.\n\n\nFocused delivery\nWorkshops, analysis and hands-on work with your team. Remote, hybrid or on site.\n\n\nHandover\nWritten recommendations and working assets your team owns. I aim to build your capability, not dependency on me.\n\n\nI take on a small number of engagements alongside my main role. I don’t advise companies developing medicines or take on anything that could compete with my employer, and I’ll always flag any potential conflict of interest at the start."
+  },
+  {
+    "objectID": "index.html#lets-talk-about-your-data",
+    "href": "index.html#lets-talk-about-your-data",
+    "title": "Data & AI Advice for Research Organisations – Dr Ian Henry",
+    "section": "Let’s talk about your data",
+    "text": "Let’s talk about your data\nBook a free intro call consulting@drianhenry.co.uk"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact – Consulting – Dr Ian Henry",
+    "section": "",
+    "text": "Get in touch\nTell me what you’re trying to achieve with your data. The first call is free, with no obligation: we’ll see whether I’m the right fit.\n\n Book a free 30-minute intro call \n\n\nEmail: consulting@drianhenry.co.uk\nLinkedIn: Dr Ian Henry"
   }
 ]
