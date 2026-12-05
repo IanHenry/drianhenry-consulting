@@ -1,5 +1,7 @@
 ---
 title: "Contact – Consulting"
+description: "Tell me what you're trying to achieve with your data. The first call is free, with no obligation: we'll see whether I'm the right fit."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero}

@@ -4,10 +4,11 @@ description: "Independent advice on data and AI strategy, FAIR data, research co
 author: "Dr Ian Henry"
 keywords: ["research data strategy", "FAIR data", "research computing", "data science teams", "AI in research", "scientific computing"]
 canonical: "https://consulting.drianhenry.co.uk/"
-og-title: "Data & AI Advice for Research Organisations – Dr Ian Henry"
-og-description: "Independent data and AI advice for universities, research institutes and science organisations."
-og-image: "images/hero-consulting.jpg"
-twitter-card: "summary_large_image"
+open-graph:
+  description: "Independent data and AI advice for universities, research institutes and science organisations."
+twitter-card:
+  description: "Independent data and AI advice for universities, research institutes and science organisations."
+image: "images/preview-card.jpg"
 ---
 
 ::: {.hero .hero-v2}
