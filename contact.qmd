@@ -1,5 +1,5 @@
 ---
-title: "Contact – Consulting – Dr Ian Henry"
+title: "Contact – Consulting"
 ---
 
 ::: {.hero}

@@ -1,5 +1,5 @@
 ---
-title: "Data & AI Advice for Research Organisations – Dr Ian Henry"
+title: "Data & AI Advice for Research Organisations"
 description: "Independent advice on data and AI strategy, FAIR data, research computing and data science teams, for universities, research institutes and science organisations."
 author: "Dr Ian Henry"
 keywords: ["research data strategy", "FAIR data", "research computing", "data science teams", "AI in research", "scientific computing"]
