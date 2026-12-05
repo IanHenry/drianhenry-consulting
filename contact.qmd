@@ -1,23 +1,22 @@
 ---
-title: Contact Consulting
+title: "Contact – Consulting – Dr Ian Henry"
 ---
 
-# Contact Me
+::: {.hero}
 
-For consulting inquiries:
+# Get in touch
 
-<div style="text-align:left; margin:2rem 0;">
-  <button 
-    class="btn btn-primary btn-lg"
-    style="background-color: #4c0896; border-color: #4c0896; color: white;"
+[Tell me what you're trying to achieve with your data. The first call is free, with no obligation: we'll see whether I'm the right fit.]{.lede}
+
+<div style="margin:1.75rem 0 0.5rem;">
+  <button class="btn btn-lg"
     data-cal-link="drianhenry/introductory-business-consultation"
     data-cal-namespace="introductory-business-consultation"
     data-cal-config='{"layout":"month_view"}'>
-    Book a Free Introductory Conversation
+    Book a free 30-minute intro call
   </button>
 </div>
+:::
 
-**Email:** [consulting@drianhenry.co.uk](mailto:consulting@drianhenry.co.uk)
-
+**Email:** [consulting@drianhenry.co.uk](mailto:consulting@drianhenry.co.uk)  
 **LinkedIn:** [Dr Ian Henry](https://www.linkedin.com/in/ian-henry-a0348515/)
-

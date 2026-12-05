@@ -1,11 +1,5 @@
-@use "sass:color";
-
-// Primary & secondary colors
-$primary: #1a237e;   // Deep indigo
-$secondary: #536dfe; // Vibrant accent
-
-// Background & text
-$bg-light: #e8eaf6;     // Soft professional background
-$text-color: #1a237e;   // Indigo text for readability
-$heading-color: #0d133f; // Strong headings
-
+/* Signature colour for the consulting site. Brand colours and layout live in _base.css. */
+:root {
+  --accent: #2f55d4;
+  --accent-soft: #ebeffc;
+}

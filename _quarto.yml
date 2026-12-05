@@ -4,17 +4,21 @@ project:
   resources: images
 
 website:
-  title: "Consulting – Dr Ian Henry"
-  site-url: "consulting.drianhenry.co.uk"
+  title: "Dr Ian Henry"
+  site-url: "https://consulting.drianhenry.co.uk"
+  search: false
   favicon: images/favicon.ico
   navbar:
+    background: light
+    logo: images/mark.png
+    logo-alt: "Dr Ian Henry logo"
     left:
       - text: Home
         href: index.qmd
       - text: Contact
         href: contact.qmd
     right:
-      - text: Main
+      - text: "Ian's profile ↗"
         href: https://drianhenry.co.uk
 
 format:

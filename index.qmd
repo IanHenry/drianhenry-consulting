@@ -1,231 +1,112 @@
 ---
-title: "Data Strategy & Consulting – Dr Ian Henry"
-description: "Strategic consulting for life science organisations: data strategy, AI adoption, and digital transformation to deliver actionable insights."
+title: "Data & AI Advice for Research Organisations – Dr Ian Henry"
+description: "Independent advice on data and AI strategy, FAIR data, research computing and data science teams, for universities, research institutes and science organisations."
 author: "Dr Ian Henry"
-keywords: ["data consulting", "digital transformation", "life science consulting", "FAIR data", "AI strategy", "analytics consulting"]
+keywords: ["research data strategy", "FAIR data", "research computing", "data science teams", "AI in research", "scientific computing"]
 canonical: "https://consulting.drianhenry.co.uk/"
-og-title: "Data Strategy & Consulting – Dr Ian Henry"
-og-description: "Deliver actionable data strategies, AI implementation, and digital transformation services for life science organisations."
+og-title: "Data & AI Advice for Research Organisations – Dr Ian Henry"
+og-description: "Independent data and AI advice for universities, research institutes and science organisations."
 og-image: "images/hero-consulting.jpg"
 twitter-card: "summary_large_image"
 ---
 
-<!-- Hero Section -->
-<div class="parallax light-overlay" style="background-image: url('images/hero-consulting.jpg'); --overlay-opacity: 0.35;">
-  <div class="overlay">
-   <h1>Consulting in Science, Data & Strategy</h1>
-   <h3>Transforming data into insight — and insight into action</h3>
-  </div>
-</div>
-
-# 1. Overview
-
-<div class="service-card card">
-
-I provide strategic consulting and advisory services for organisations in life sciences, healthcare, and data-driven industries — helping them design, implement, and scale effective data and digital strategies.
-
-With experience spanning academia, biotech, and corporate R&D — including leadership of data science strategy at AstraZeneca and advisory roles across European research institutes — I bridge the gap between technical innovation and organisational impact.
-
-**Consulting services help organisations:**
-- Define and deliver clear data strategies aligned with business goals  
-- Implement FAIR and reproducible data governance frameworks  
-- Build capacity in AI, data science, and digital transformation  
-- Translate complex data into actionable insight for science and strategy  
-- Develop teams and culture for sustainable, data-driven decision-making  
-
-</div>
-
-# 2. Consulting Services
-
-<div class="card-grid">
-
-<div class="service-card card">
-
-### Data Strategy & Governance {{< iconify lucide:database >}} {{< iconify lucide:shield >}}
-
-- Design data strategies tailored to scientific and organisational goals  
-- Implement FAIR, compliant, and scalable data governance frameworks  
-- Improve discoverability, interoperability, and reuse of research data  
-- Create measurable policies that reduce data access time and increase efficiency  
-
-</div>
-
-<div class="service-card card">
-
-### Digital & AI Transformation {{< iconify lucide:cpu >}} {{< iconify lucide:settings >}}
-
-- Develop actionable roadmaps for digital transformation  
-- Integrate AI and machine learning for research and operational insight  
-- Support adoption of cloud, automation, and advanced analytics platforms  
-- Align technology decisions with organisational capability and culture  
-
-</div>
-
-<div class="service-card card">
-
-### Scientific & Clinical Data Consulting {{< iconify lucide:flask-conical >}} {{< iconify lucide:activity >}}
-
-- Design and interpret multi-modal clinical and omics data projects  
-- Build reproducible analysis pipelines (Python, R, bioinformatics)  
-- Apply data science for translational research and precision medicine  
-- Support publication-quality results and cross-disciplinary collaboration  
-
-</div>
-
-</div>
-
-# 3. Achievements & Experience
-
-<div class="card-grid">
-
-<div class="service-card card">
-
-### Strategic Leadership {{< iconify lucide:target >}} {{< iconify lucide:bar-chart >}}
-
-- Led AstraZeneca CVRM data science strategy, enhancing R&D decision-making  
-- Directed cross-functional teams in computational biology and data analytics  
-- Delivered end-to-end initiatives from strategy to implementation  
-
-</div>
-
-<div class="service-card card">
-
-### Advisory Impact {{< iconify lucide:briefcase >}} {{< iconify lucide:users >}}
-
-- Provided strategic data science guidance to major European research institutions  
-- Consulted on digital transformation and FAIR data frameworks  
-- Helped organisations unlock actionable insights from complex, distributed data  
-
-</div>
-
-<div class="service-card card">
-
-### Proven Results {{< iconify lucide:check-circle >}} {{< iconify lucide:clock >}}
-
-- Reduced data access times from months to hours through data governance reform  
-- Designed reproducible research workflows across multi-site collaborations  
-- Integrated academic, clinical, and corporate data for strategic decision-making  
-
-</div>
-
-</div>
-
-# 4. Consulting Philosophy
-
-<div class="card-grid">
-
-<div class="service-card card">
-
-### Evidence-Driven Strategy {{< iconify lucide:brain >}} {{< iconify lucide:lightbulb >}}
-
-- Grounded in data-driven decision-making and scientific methodology  
-- Balances innovation with practicality and operational realities  
-- Ensures recommendations are measurable, reproducible, and sustainable  
-
-</div>
-
-<div class="service-card card">
-
-### Collaborative & Adaptive Approach {{< iconify lucide:users >}} {{< iconify lucide:compass >}}
-
-- Works closely with stakeholders to co-design solutions  
-- Tailors engagement to organisational maturity and capability  
-- Builds internal ownership for long-term success  
-
-</div>
-
-<div class="service-card card">
-
-### Capacity & Culture Development {{< iconify lucide:trending-up >}} {{< iconify lucide:heart >}}
-
-- Focuses on team empowerment, mentoring, and knowledge transfer  
-- Integrates technical delivery with leadership and culture change  
-- Helps organisations grow capability — not dependency  
-
-</div>
-
-</div>
-
-# 5. How I Work
-
-<div class="card-grid">
-
-<div class="service-card card">
-
-### Collaborative Workshops {{< iconify lucide:calendar >}} {{< iconify lucide:message-square >}}
-
-- Discovery sessions with leadership and technical teams  
-- Alignment of data strategy with business and research objectives  
-- Rapid identification of opportunities and blockers  
-
-</div>
-
-<div class="service-card card">
-
-### Strategic Roadmapping {{< iconify lucide:map >}} {{< iconify lucide:target >}}
-
-- Tailored strategy documents with clear milestones and KPIs  
-- Integration of technical, organisational, and cultural dimensions  
-- Actionable recommendations for sustainable transformation  
-
-</div>
-
-<div class="service-card card">
-
-### Mentoring & Team Development {{< iconify lucide:users >}} {{< iconify lucide:graduation-cap >}}
-
-- Hands-on mentoring for data and digital teams  
-- Coaching leaders on managing change and technical delivery  
-- Building self-sufficient, high-performing analytical teams  
-
-</div>
-
-</div>
-
-# 6. Get in Touch
-
-<div class="card-grid">
-
-<div class="service-card card">
-
-### Contact Me {{< iconify lucide:mail >}}
-
-Ready to explore how consulting can accelerate your organisation’s goals?  
-Contact me to discuss your needs or arrange an initial consultation.
-
-📧 Email: [consulting@drianhenry.co.uk](mailto:consulting@drianhenry.co.uk)  
-🌐 Book online: [Contact Form →](contact.qmd)
-
-</div>
-
-<div class="service-card card">
-
-### Engagement Options {{< iconify lucide:book-open >}}
-
-- Short-term strategy sprints or project-specific consulting  
-- Long-term advisory partnerships for ongoing transformation  
-- Flexible engagement formats — remote, hybrid, or on-site  
-
-</div>
-
-<div class="service-card card">
-
-### Next Steps {{< iconify lucide:compass >}}
-
-- Initial consultation to define objectives and scope  
-- Custom proposal with clear deliverables and timeline  
-- Continuous collaboration and measurable outcomes  
-
-</div>
-
-</div>
-
----
-
-<div class="service-card card" style="text-align:center; margin-top:2rem;">
-  <h3>Bridging Coaching & Consulting {{< iconify lucide:link >}}</h3>
-  <p>Consulting turns data and strategy into impact — while coaching develops the people who deliver it.  
-  Together, they build the technical and leadership foundations for lasting organisational success.</p>
-  <p><a href="https://coaching.drianhenry.co.uk">Explore Coaching →</a></p>
-</div>
-
+::: {.hero .hero-v2}
+
+# Get your data science out of the slide deck and into decisions
+
+[I help universities, research institutes and science organisations use their data well. That means a data and AI strategy that fits the science, foundations your team can build on, and the right people to run them. It's practical, senior advice from someone who has done the work in academic research and in industry.]{.lede}
+
+::: {.cta-row}
+[Book a free intro call](contact.qmd){.btn-accent}
+[See how I work](#how-i-work){.btn-quiet}
+:::
+:::
+
+::: {.block}
+## Where I can help
+
+::: {.card-grid .two}
+::: {.card}
+[Strategy]{.card-meta}
+
+### Data & AI strategy review
+
+A focused look at your data, people, tools and workflows. You'll get a short, prioritised plan: what to do first, what to stop, and where AI genuinely helps versus where it's hype.
+:::
+::: {.card}
+[Ideas]{.card-meta}
+
+### Talks & workshops
+
+Talks and workshops on AI and data in research: what foundation models and predictive biology can realistically do, and how to get value from them. For leadership teams, departments and conferences.
+:::
+::: {.card}
+[Foundations]{.card-meta}
+
+### FAIR data & research computing
+
+Making data findable and reusable, setting up governance that enables work rather than blocking it, and getting research computing (HPC and cloud) to serve scientists. I've used governance reform to cut data access times from months to hours.
+:::
+::: {.card}
+[People]{.card-meta}
+
+### Building data science teams
+
+Hiring plans, team structure, ways of working and mentoring for new data leaders. It's drawn from building two teams from scratch.
+:::
+:::
+:::
+
+::: {.block}
+## Why work with me
+
+::: {.cap-grid .two}
+::: {.cap}
+### I've seen data science deliver in industry
+As Senior Director, Data Science & AI at a global pharmaceutical company, I have led teams taking data science from discovery into clinical study design.
+:::
+::: {.cap}
+### I've built research infrastructure
+I founded the Scientific Computing Facility at the Max Planck Institute in Dresden and grew it to a team of 12 serving 400+ scientists.
+:::
+::: {.cap}
+### I'm a scientist first
+PhD in computational biology, 26 peer-reviewed papers (*Nature*, *Cell*), cited 4,600+ times, and co-inventor on licensed patents.
+:::
+::: {.cap}
+### I've studied what makes R&D efficient
+My MBA (Distinction) focused on improving pharma R&D efficiency with data and digital technology. I'm also a Chartered Manager and CMI Fellow.
+:::
+:::
+:::
+
+::: {.block #how-i-work}
+## How I work
+
+::: {.steps}
+::: {.step}
+### Intro call
+A free 30-minute conversation about what you're trying to achieve and whether I'm the right fit.
+:::
+::: {.step}
+### Short proposal
+A clear scope, deliverables, timeline and cost, so you know exactly what you’re getting.
+:::
+::: {.step}
+### Focused delivery
+Workshops, analysis and hands-on work with your team. Remote, hybrid or on site.
+:::
+::: {.step}
+### Handover
+Written recommendations and working assets your team owns. I aim to build your capability, not dependency on me.
+:::
+:::
+
+[I take on a small number of engagements alongside my main role. I don't advise companies developing medicines or take on anything that could compete with my employer, and I'll always flag any potential conflict of interest at the start.]{.small}
+:::
+
+::: {.callout-band}
+## Let's talk about your data
+
+[Book a free intro call](contact.qmd){.btn-accent}  [consulting@drianhenry.co.uk](mailto:consulting@drianhenry.co.uk){.btn-quiet}
+:::

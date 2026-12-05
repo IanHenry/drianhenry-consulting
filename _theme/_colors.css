@@ -1,3 +1,5 @@
-
-
-/*# sourceMappingURL=_colors.css.map */
+/* Signature colour for the consulting site. Brand colours and layout live in _base.css. */
+:root {
+  --accent: #2f55d4;
+  --accent-soft: #ebeffc;
+}
